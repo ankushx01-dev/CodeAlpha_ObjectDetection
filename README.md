@@ -2,16 +2,20 @@
 
 <div align="center">
 
-# AI Language Translator
+# AI Object Detection System
 
-Modern multilingual AI-powered translation web application built using Streamlit and Google Translator APIs.
+Real-time AI-powered object detection application built using YOLOv8, OpenCV, and Computer Vision.
 
 <img src="./assets/preview.png" alt="Project Preview" width="900"/>
 
 <br>
 
-<a href="https://streamlit.io/">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+<a href="https://opencv.org/">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+</a>
+
+<a href="https://ultralytics.com/yolov8">
+  <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge" />
 </a>
 
 </div>
@@ -20,23 +24,23 @@ Modern multilingual AI-powered translation web application built using Streamlit
 
 ## Overview
 
-AI Language Translator is a lightweight multilingual translation web application designed for fast and accurate text translation.
+AI Object Detection System is a real-time computer vision application capable of detecting and identifying multiple objects directly from a webcam feed.
 
-The application supports automatic language detection, multiple target languages, clean UI rendering, and instant translation using Google Translator APIs.
+The project uses the YOLOv8 deep learning model for fast and accurate object detection combined with OpenCV for video processing and rendering.
 
-The focus of the project is simplicity, responsiveness, and real-time usability.
+The application is optimized for lightweight real-time performance and interactive visual detection.
 
 ---
 
 ## Features
 
-- Automatic language detection
-- Multiple language support
-- Fast translation processing
-- Responsive Streamlit interface
-- Copy translated text instantly
-- Input validation and error handling
-- Modern dark UI
+- Real-time webcam object detection
+- YOLOv8 deep learning model
+- Fast inference and rendering
+- Bounding box visualization
+- Confidence score display
+- Multiple object recognition
+- Lightweight computer vision pipeline
 
 ---
 
@@ -45,33 +49,18 @@ The focus of the project is simplicity, responsiveness, and real-time usability.
 <p align="center">
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Google_Translator_API-4285F4?style=for-the-badge&logo=googletranslate&logoColor=white" />
-<img src="https://img.shields.io/badge/Deep_Translator-000000?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Ultralytics-000000?style=for-the-badge" />
 
 </p>
-
----
-
-## Supported Languages
-
-- English
-- Hindi
-- Punjabi
-- French
-- German
-- Spanish
-- Japanese
-- Chinese
-- Russian
-- Arabic
 
 ---
 
 ## Project Structure
 
 ```bash
-CodeAlpha_LanguageTranslator/
+CodeAlpha_ObjectDetection/
 │
 ├── app.py
 ├── requirements.txt
@@ -85,40 +74,54 @@ CodeAlpha_LanguageTranslator/
 ## Installation
 
 ```bash
-git clone https://github.com/ankushx01-dev/CodeAlpha_LanguageTranslator.git
+git clone https://github.com/ankushx01-dev/CodeAlpha_ObjectDetection.git
 
-cd CodeAlpha_LanguageTranslator
+cd CodeAlpha_ObjectDetection
 
 pip install -r requirements.txt
 
-streamlit run app.py
+python app.py
 ```
 
 ---
 
-## Application Workflow
+## Detection Workflow
 
-User Input
-→ Language Detection
-→ Translation Processing
-→ Render Output
-→ Copy Translation
+Webcam Input
+→ YOLOv8 Inference
+→ Object Detection
+→ Bounding Box Rendering
+→ Real-Time Display
+
+---
+
+## Detected Objects
+
+The system can detect multiple real-world objects including:
+
+- Person
+- Mobile Phone
+- Bottle
+- Chair
+- Car
+- Laptop
+- Keyboard
+- Mouse
+- Book
+- Cup
+- And many more...
 
 ---
 
 ## Future Improvements
 
-- Voice input support
-- Text-to-speech
-- Translation history
-- More language integrations
-- AI conversation translation
-
----
-
-## Internship Information
-
-This project was developed as part of the Artificial Intelligence Internship at CodeAlpha.
+- Object tracking system
+- Custom trained models
+- Vehicle counting
+- Face detection
+- Speed estimation
+- Live analytics dashboard
+- Streamlit web integration
 
 ---
 
@@ -126,7 +129,7 @@ This project was developed as part of the Artificial Intelligence Internship at 
 
 Ankush Rana
 
-
+Happy to Connect 
 ---
 
 ## License
